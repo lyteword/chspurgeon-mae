@@ -1,8 +1,7 @@
 ---
-title: "April 4 | Read Morning and Evening Online"
-linkTitle: "April 4"
-description: >
-  Readings for April 4 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: 2 Corinthians 5:21, Isaiah 2:3
+title: "April 4"
+linkTitle: "4"
+description: "Readings for April 4 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: 2 Corinthians 5:21, Isaiah 2:3"
 weight: 4
 ---
 

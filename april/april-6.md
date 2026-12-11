@@ -1,8 +1,7 @@
 ---
-title: "April 6 | Read Morning and Evening Online"
-linkTitle: "April 6"
-description: >
-  Readings for April 6 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Hebrews 13:13, Psalm 118:12
+title: "April 6"
+linkTitle: "6"
+description: "Readings for April 6 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Hebrews 13:13, Psalm 118:12"
 weight: 6
 ---
 
