@@ -1,8 +1,7 @@
 ---
-title: "August 15 | Read Morning and Evening Online"
-linkTitle: "August 15"
-description: >
-  Readings for August 15 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Genesis 24:63, Ezekiel 36:26
+title: "August 15"
+linkTitle: "15"
+description: "Readings for August 15 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Genesis 24:63, Ezekiel 36:26"
 weight: 15
 ---
 

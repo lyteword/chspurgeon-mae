@@ -1,8 +1,7 @@
 ---
-title: "August 7 | Read Morning and Evening Online"
-linkTitle: "August 7"
-description: >
-  Readings for August 7 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Song of Solomon 1:4, 1 Thessalonians 2:18
+title: "August 7"
+linkTitle: "7"
+description: "Readings for August 7 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Song of Solomon 1:4, 1 Thessalonians 2:18"
 weight: 7
 ---
 

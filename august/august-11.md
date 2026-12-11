@@ -1,8 +1,7 @@
 ---
-title: "August 11 | Read Morning and Evening Online"
-linkTitle: "August 11"
-description: >
-  Readings for August 11 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Job 29:2, 2 Thessalonians 2:16
+title: "August 11"
+linkTitle: "11"
+description: "Readings for August 11 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Job 29:2, 2 Thessalonians 2:16"
 weight: 11
 ---
 

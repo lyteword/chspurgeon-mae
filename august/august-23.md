@@ -1,8 +1,7 @@
 ---
-title: "August 23 | Read Morning and Evening Online"
-linkTitle: "August 23"
-description: >
-  Readings for August 23 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Isaiah 65:19, Ephesians 3:17
+title: "August 23"
+linkTitle: "23"
+description: "Readings for August 23 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Isaiah 65:19, Ephesians 3:17"
 weight: 23
 ---
 

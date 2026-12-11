@@ -1,8 +1,7 @@
 ---
-title: "August 12 | Read Morning and Evening Online"
-linkTitle: "August 12"
-description: >
-  Readings for August 12 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Psalm 97:1, Genesis 9:14
+title: "August 12"
+linkTitle: "12"
+description: "Readings for August 12 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Psalm 97:1, Genesis 9:14"
 weight: 12
 ---
 
