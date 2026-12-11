@@ -1,8 +1,7 @@
 ---
-title: "March 7 | Read Morning and Evening Online"
-linkTitle: "March 7"
-description: >
-  Readings for March 7 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Mark 11:22, Psalm 118:8
+title: "March 7"
+linkTitle: "7"
+description: "Readings for March 7 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Mark 11:22, Psalm 118:8"
 weight: 7
 ---
 

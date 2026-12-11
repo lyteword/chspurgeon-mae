@@ -1,8 +1,7 @@
 ---
-title: "March 16 | Read Morning and Evening Online"
-linkTitle: "March 16"
-description: >
-  Readings for March 16 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Psalm 39:12, Psalm 19:13
+title: "March 16"
+linkTitle: "16"
+description: "Readings for March 16 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Psalm 39:12, Psalm 19:13"
 weight: 16
 ---
 

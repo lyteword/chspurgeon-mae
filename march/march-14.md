@@ -1,8 +1,7 @@
 ---
-title: "March 14 | Read Morning and Evening Online"
-linkTitle: "March 14"
-description: >
-  Readings for March 14 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: 1 Corinthians 10:12, Psalm 39:1
+title: "March 14"
+linkTitle: "14"
+description: "Readings for March 14 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: 1 Corinthians 10:12, Psalm 39:1"
 weight: 14
 ---
 

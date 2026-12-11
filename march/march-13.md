@@ -1,8 +1,7 @@
 ---
-title: "March 13 | Read Morning and Evening Online"
-linkTitle: "March 13"
-description: >
-  Readings for March 13 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: 2 Kings 7:3, Genesis 8:9
+title: "March 13"
+linkTitle: "13"
+description: "Readings for March 13 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: 2 Kings 7:3, Genesis 8:9"
 weight: 13
 ---
 

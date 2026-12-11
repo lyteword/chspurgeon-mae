@@ -1,8 +1,7 @@
 ---
-title: "March 6 | Read Morning and Evening Online"
-linkTitle: "March 6"
-description: >
-  Readings for March 6 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: John 3:7, Proverbs 18:12
+title: "March 6"
+linkTitle: "6"
+description: "Readings for March 6 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: John 3:7, Proverbs 18:12"
 weight: 6
 ---
 

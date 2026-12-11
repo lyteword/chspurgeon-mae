@@ -1,8 +1,7 @@
 ---
-title: "March 5 | Read Morning and Evening Online"
-linkTitle: "March 5"
-description: >
-  Readings for March 5 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: 1 Thessalonians 5:6, Psalm 35:3
+title: "March 5"
+linkTitle: "5"
+description: "Readings for March 5 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: 1 Thessalonians 5:6, Psalm 35:3"
 weight: 5
 ---
 
