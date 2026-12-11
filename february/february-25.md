@@ -1,8 +1,7 @@
 ---
-title: "February 25 | Read Morning and Evening Online"
-linkTitle: "February 25"
-description: >
-  Readings for February 25 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Matthew 3:7, Jonah 1:3
+title: "February 25"
+linkTitle: "25"
+description: "Readings for February 25 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Matthew 3:7, Jonah 1:3"
 weight: 25
 ---
 
