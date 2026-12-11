@@ -1,8 +1,7 @@
 ---
-title: "February 10 | Read Morning and Evening Online"
-linkTitle: "February 10"
-description: >
-  Readings for February 10 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Philippians 4:12, Isaiah 44:22
+title: "February 10"
+linkTitle: "10"
+description: "Readings for February 10 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Philippians 4:12, Isaiah 44:22"
 weight: 10
 ---
 

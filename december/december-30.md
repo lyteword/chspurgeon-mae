@@ -1,8 +1,7 @@
 ---
-title: "December 30 | Read Morning and Evening Online"
-linkTitle: "December 30"
-description: >
-  Readings for December 30 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Ecclesiastes 7:8, 2 Samuel 2:26
+title: "December 30"
+linkTitle: "30"
+description: "Readings for December 30 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Ecclesiastes 7:8, 2 Samuel 2:26"
 weight: 30
 ---
 

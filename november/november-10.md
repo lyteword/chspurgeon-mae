@@ -1,8 +1,7 @@
 ---
-title: "November 10 | Read Morning and Evening Online"
-linkTitle: "November 10"
-description: >
-  Readings for November 10 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Deuteronomy 33:27, Matthew 10:25
+title: "November 10"
+linkTitle: "10"
+description: "Readings for November 10 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Deuteronomy 33:27, Matthew 10:25"
 weight: 10
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "November 12 | Read Morning and Evening Online"
-linkTitle: "November 12"
-description: >
-  Readings for November 12 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: 1 Peter 1:7, Luke 6:12
+title: "November 12"
+linkTitle: "12"
+description: "Readings for November 12 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: 1 Peter 1:7, Luke 6:12"
 weight: 12
 ---
 

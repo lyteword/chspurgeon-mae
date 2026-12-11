@@ -1,8 +1,7 @@
 ---
-title: "February 8 | Read Morning and Evening Online"
-linkTitle: "February 8"
-description: >
-  Readings for February 8 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Matthew 1:21, Matthew 1:21
+title: "February 8"
+linkTitle: "8"
+description: "Readings for February 8 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Matthew 1:21, Matthew 1:21"
 weight: 8
 ---
 

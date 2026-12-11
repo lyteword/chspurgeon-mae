@@ -1,8 +1,7 @@
 ---
-title: "September 21 | Read Morning and Evening Online"
-linkTitle: "September 21"
-description: >
-  Readings for September 21 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Jeremiah 32:41, Psalm 26:9
+title: "September 21"
+linkTitle: "21"
+description: "Readings for September 21 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Jeremiah 32:41, Psalm 26:9"
 weight: 21
 ---
 

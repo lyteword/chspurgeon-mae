@@ -1,8 +1,7 @@
 ---
-title: "December 6 | Read Morning and Evening Online"
-linkTitle: "December 6"
-description: >
-  Readings for December 6 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: 1 Corinthians 15:48, Revelation 1:13
+title: "December 6"
+linkTitle: "6"
+description: "Readings for December 6 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: 1 Corinthians 15:48, Revelation 1:13"
 weight: 6
 ---
 

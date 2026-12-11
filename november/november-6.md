@@ -1,8 +1,7 @@
 ---
-title: "November 6 | Read Morning and Evening Online"
-linkTitle: "November 6"
-description: >
-  Readings for November 6 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Isaiah 44:3, Hebrews 9:20
+title: "November 6"
+linkTitle: "6"
+description: "Readings for November 6 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Isaiah 44:3, Hebrews 9:20"
 weight: 6
 ---
 

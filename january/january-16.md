@@ -1,8 +1,7 @@
 ---
-title: "January 16 | Read Morning and Evening Online"
-linkTitle: "January 16"
-description: >
-  Readings for January 16 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Isaiah 41:14, Daniel 9:26
+title: "January 16"
+linkTitle: "16"
+description: "Readings for January 16 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Isaiah 41:14, Daniel 9:26"
 weight: 16
 ---
 

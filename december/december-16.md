@@ -1,8 +1,7 @@
 ---
-title: "December 16 | Read Morning and Evening Online"
-linkTitle: "December 16"
-description: >
-  Readings for December 16 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Matthew 11:28, Isaiah 48:8
+title: "December 16"
+linkTitle: "16"
+description: "Readings for December 16 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Matthew 11:28, Isaiah 48:8"
 weight: 16
 ---
 

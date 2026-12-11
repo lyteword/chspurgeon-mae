@@ -1,8 +1,7 @@
 ---
-title: "August 16 | Read Morning and Evening Online"
-linkTitle: "August 16"
-description: >
-  Readings for August 16 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Psalm 29:2, Romans 8:23
+title: "August 16"
+linkTitle: "16"
+description: "Readings for August 16 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Psalm 29:2, Romans 8:23"
 weight: 16
 ---
 

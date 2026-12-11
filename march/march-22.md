@@ -1,8 +1,7 @@
 ---
-title: "March 22 | Read Morning and Evening Online"
-linkTitle: "March 22"
-description: >
-  Readings for March 22 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Matthew 26:39, John 17:24
+title: "March 22"
+linkTitle: "22"
+description: "Readings for March 22 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Matthew 26:39, John 17:24"
 weight: 22
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "April 29 | Read Morning and Evening Online"
-linkTitle: "April 29"
-description: >
-  Readings for April 29 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Jeremiah 17:17, Psalm 149:4
+title: "April 29"
+linkTitle: "29"
+description: "Readings for April 29 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Jeremiah 17:17, Psalm 149:4"
 weight: 29
 ---
 

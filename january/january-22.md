@@ -1,8 +1,7 @@
 ---
-title: "January 22 | Read Morning and Evening Online"
-linkTitle: "January 22"
-description: >
-  Readings for January 22 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Ezekiel 15:2, Job 1:9
+title: "January 22"
+linkTitle: "22"
+description: "Readings for January 22 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Ezekiel 15:2, Job 1:9"
 weight: 22
 ---
 

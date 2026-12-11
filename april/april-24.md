@@ -1,8 +1,7 @@
 ---
-title: "April 24 | Read Morning and Evening Online"
-linkTitle: "April 24"
-description: >
-  Readings for April 24 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Nehemiah 9:38, Song of Solomon 2:12
+title: "April 24"
+linkTitle: "24"
+description: "Readings for April 24 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Nehemiah 9:38, Song of Solomon 2:12"
 weight: 24
 ---
 

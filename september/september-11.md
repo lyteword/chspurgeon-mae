@@ -1,8 +1,7 @@
 ---
-title: "September 11 | Read Morning and Evening Online"
-linkTitle: "September 11"
-description: >
-  Readings for September 11 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: 2 Corinthians 6:17, Psalms 5:8
+title: "September 11"
+linkTitle: "11"
+description: "Readings for September 11 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: 2 Corinthians 6:17, Psalms 5:8"
 weight: 11
 ---
 

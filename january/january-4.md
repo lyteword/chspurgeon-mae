@@ -1,8 +1,7 @@
 ---
-title: "January 4 | Read Morning and Evening Online"
-linkTitle: "January 4"
-description: >
-  Readings for January 4 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: 2 Peter 3:18, Genesis 42:8
+title: "January 4"
+linkTitle: "4"
+description: "Readings for January 4 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: 2 Peter 3:18, Genesis 42:8"
 weight: 4
 ---
 

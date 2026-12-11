@@ -1,8 +1,7 @@
 ---
-title: "November 9 | Read Morning and Evening Online"
-linkTitle: "November 9"
-description: >
-  Readings for November 9 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Colossians 2:6, Isaiah 33:16
+title: "November 9"
+linkTitle: "9"
+description: "Readings for November 9 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Colossians 2:6, Isaiah 33:16"
 weight: 9
 ---
 

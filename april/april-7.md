@@ -1,8 +1,7 @@
 ---
-title: "April 7 | Read Morning and Evening Online"
-linkTitle: "April 7"
-description: >
-  Readings for April 7 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Psalm 4:2, Psalm 51:14
+title: "April 7"
+linkTitle: "7"
+description: "Readings for April 7 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Psalm 4:2, Psalm 51:14"
 weight: 7
 ---
 

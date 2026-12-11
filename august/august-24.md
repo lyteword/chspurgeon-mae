@@ -1,8 +1,7 @@
 ---
-title: "August 24 | Read Morning and Evening Online"
-linkTitle: "August 24"
-description: >
-  Readings for August 24 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Micah 2:13, Exodus 22:6
+title: "August 24"
+linkTitle: "24"
+description: "Readings for August 24 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Micah 2:13, Exodus 22:6"
 weight: 24
 ---
 

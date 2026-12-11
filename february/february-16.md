@@ -1,8 +1,7 @@
 ---
-title: "February 16 | Read Morning and Evening Online"
-linkTitle: "February 16"
-description: >
-  Readings for February 16 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Philippians 4:11, Nehemiah 9:20
+title: "February 16"
+linkTitle: "16"
+description: "Readings for February 16 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Philippians 4:11, Nehemiah 9:20"
 weight: 16
 ---
 

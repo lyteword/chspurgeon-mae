@@ -1,8 +1,7 @@
 ---
-title: "May 30 | Read Morning and Evening Online"
-linkTitle: "May 30"
-description: >
-  Readings for May 30 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Song of Solomon 2:15, Romans 6:6
+title: "May 30"
+linkTitle: "30"
+description: "Readings for May 30 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Song of Solomon 2:15, Romans 6:6"
 weight: 30
 ---
 

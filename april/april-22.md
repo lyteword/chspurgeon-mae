@@ -1,8 +1,7 @@
 ---
-title: "April 22 | Read Morning and Evening Online"
-linkTitle: "April 22"
-description: >
-  Readings for April 22 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Acts 5:31, Psalm 91:5
+title: "April 22"
+linkTitle: "22"
+description: "Readings for April 22 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Acts 5:31, Psalm 91:5"
 weight: 22
 ---
 

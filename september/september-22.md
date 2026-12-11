@@ -1,8 +1,7 @@
 ---
-title: "September 22 | Read Morning and Evening Online"
-linkTitle: "September 22"
-description: >
-  Readings for September 22 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Psalm 149:2, Psalm 61:2
+title: "September 22"
+linkTitle: "22"
+description: "Readings for September 22 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Psalm 149:2, Psalm 61:2"
 weight: 22
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "November 1 | Read Morning and Evening Online"
-linkTitle: "November 1"
-description: >
-  Readings for November 1 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Philemon 2, Matthew 24:39
+title: "November 1"
+linkTitle: "1"
+description: "Readings for November 1 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Philemon 2, Matthew 24:39"
 weight: 1
 ---
 

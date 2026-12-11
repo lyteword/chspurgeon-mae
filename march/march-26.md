@@ -1,8 +1,7 @@
 ---
-title: "March 26 | Read Morning and Evening Online"
-linkTitle: "March 26"
-description: >
-  Readings for March 26 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: John 18:8, Mark 8:38
+title: "March 26"
+linkTitle: "26"
+description: "Readings for March 26 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: John 18:8, Mark 8:38"
 weight: 26
 ---
 

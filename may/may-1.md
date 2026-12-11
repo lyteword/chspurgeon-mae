@@ -1,8 +1,7 @@
 ---
-title: "May 1 | Read Morning and Evening Online"
-linkTitle: "May 1"
-description: >
-  Readings for May 1 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Song of Solomon 5:13, Song of Solomon 2:1
+title: "May 1"
+linkTitle: "1"
+description: "Readings for May 1 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Song of Solomon 5:13, Song of Solomon 2:1"
 weight: 1
 ---
 

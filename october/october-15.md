@@ -1,8 +1,7 @@
 ---
-title: "October 15 | Read Morning and Evening Online"
-linkTitle: "October 15"
-description: >
-  Readings for October 15 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Malachi 3:2, Exodus 34:20
+title: "October 15"
+linkTitle: "15"
+description: "Readings for October 15 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Malachi 3:2, Exodus 34:20"
 weight: 15
 ---
 

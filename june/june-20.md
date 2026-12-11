@@ -1,8 +1,7 @@
 ---
-title: "June 20 | Read Morning and Evening Online"
-linkTitle: "June 20"
-description: >
-  Readings for June 20 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Amos 9:9, Mark 1:18
+title: "June 20"
+linkTitle: "20"
+description: "Readings for June 20 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Amos 9:9, Mark 1:18"
 weight: 20
 ---
 

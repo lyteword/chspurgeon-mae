@@ -1,8 +1,7 @@
 ---
-title: "July 5 | Read Morning and Evening Online"
-linkTitle: "July 5"
-description: >
-  Readings for July 5 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Romans 1:7, Isaiah 26:4
+title: "July 5"
+linkTitle: "5"
+description: "Readings for July 5 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Romans 1:7, Isaiah 26:4"
 weight: 5
 ---
 

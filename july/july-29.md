@@ -1,8 +1,7 @@
 ---
-title: "July 29 | Read Morning and Evening Online"
-linkTitle: "July 29"
-description: >
-  Readings for July 29 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Psalm 73:23, John 6:37
+title: "July 29"
+linkTitle: "29"
+description: "Readings for July 29 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Psalm 73:23, John 6:37"
 weight: 29
 ---
 

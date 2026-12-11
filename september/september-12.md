@@ -1,8 +1,7 @@
 ---
-title: "September 12 | Read Morning and Evening Online"
-linkTitle: "September 12"
-description: >
-  Readings for September 12 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Nahum 1:2, Psalm 101:1
+title: "September 12"
+linkTitle: "12"
+description: "Readings for September 12 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Nahum 1:2, Psalm 101:1"
 weight: 12
 ---
 

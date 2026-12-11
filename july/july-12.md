@@ -1,8 +1,7 @@
 ---
-title: "July 12 | Read Morning and Evening Online"
-linkTitle: "July 12"
-description: >
-  Readings for July 12 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Jude 1, 2 Timothy 4:18
+title: "July 12"
+linkTitle: "12"
+description: "Readings for July 12 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Jude 1, 2 Timothy 4:18"
 weight: 12
 ---
 

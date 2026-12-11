@@ -1,8 +1,7 @@
 ---
-title: "April 13 | Read Morning and Evening Online"
-linkTitle: "April 13"
-description: >
-  Readings for April 13 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Song of Solomon 1:13, Leviticus 1:4
+title: "April 13"
+linkTitle: "13"
+description: "Readings for April 13 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Song of Solomon 1:13, Leviticus 1:4"
 weight: 13
 ---
 

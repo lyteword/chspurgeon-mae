@@ -1,8 +1,7 @@
 ---
-title: "December 7 | Read Morning and Evening Online"
-linkTitle: "December 7"
-description: >
-  Readings for December 7 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: 1 Corinthians 1:28, 1 Corinthians 9:22
+title: "December 7"
+linkTitle: "7"
+description: "Readings for December 7 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: 1 Corinthians 1:28, 1 Corinthians 9:22"
 weight: 7
 ---
 

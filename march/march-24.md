@@ -1,8 +1,7 @@
 ---
-title: "March 24 | Read Morning and Evening Online"
-linkTitle: "March 24"
-description: >
-  Readings for March 24 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Hebrews 5:7, Luke 10:21
+title: "March 24"
+linkTitle: "24"
+description: "Readings for March 24 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Hebrews 5:7, Luke 10:21"
 weight: 24
 ---
 

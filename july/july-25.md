@@ -1,8 +1,7 @@
 ---
-title: "July 25 | Read Morning and Evening Online"
-linkTitle: "July 25"
-description: >
-  Readings for July 25 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Genesis 39:12, Hosea 5:15
+title: "July 25"
+linkTitle: "25"
+description: "Readings for July 25 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Genesis 39:12, Hosea 5:15"
 weight: 25
 ---
 

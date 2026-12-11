@@ -1,8 +1,7 @@
 ---
-title: "May 22 | Read Morning and Evening Online"
-linkTitle: "May 22"
-description: >
-  Readings for May 22 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Psalm 107:7, Song of Solomon 1:16
+title: "May 22"
+linkTitle: "22"
+description: "Readings for May 22 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Psalm 107:7, Song of Solomon 1:16"
 weight: 22
 ---
 

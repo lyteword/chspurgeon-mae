@@ -1,8 +1,7 @@
 ---
-title: "October 26 | Read Morning and Evening Online"
-linkTitle: "October 26"
-description: >
-  Readings for October 26 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Haggai 1:9, Ecclesiastes 1:7
+title: "October 26"
+linkTitle: "26"
+description: "Readings for October 26 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Haggai 1:9, Ecclesiastes 1:7"
 weight: 26
 ---
 

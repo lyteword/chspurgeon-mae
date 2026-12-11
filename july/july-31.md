@@ -1,8 +1,7 @@
 ---
-title: "July 31 | Read Morning and Evening Online"
-linkTitle: "July 31"
-description: >
-  Readings for July 31 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: John 17:23, 1 Chronicles 9:33
+title: "July 31"
+linkTitle: "31"
+description: "Readings for July 31 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: John 17:23, 1 Chronicles 9:33"
 weight: 31
 ---
 

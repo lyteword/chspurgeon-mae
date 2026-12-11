@@ -1,8 +1,7 @@
 ---
-title: "May 29 | Read Morning and Evening Online"
-linkTitle: "May 29"
-description: >
-  Readings for May 29 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Psalm 45:7, Joshua 6:26
+title: "May 29"
+linkTitle: "29"
+description: "Readings for May 29 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Psalm 45:7, Joshua 6:26"
 weight: 29
 ---
 

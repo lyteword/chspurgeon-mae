@@ -1,8 +1,7 @@
 ---
-title: "January 21 | Read Morning and Evening Online"
-linkTitle: "January 21"
-description: >
-  Readings for January 21 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Romans 11:26, Judges 15:18
+title: "January 21"
+linkTitle: "21"
+description: "Readings for January 21 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Romans 11:26, Judges 15:18"
 weight: 21
 ---
 

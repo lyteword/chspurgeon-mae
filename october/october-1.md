@@ -1,8 +1,7 @@
 ---
-title: "October 1 | Read Morning and Evening Online"
-linkTitle: "October 1"
-description: >
-  Readings for October 1 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Song of Solomon 7:13, Psalm 84:11
+title: "October 1"
+linkTitle: "1"
+description: "Readings for October 1 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Song of Solomon 7:13, Psalm 84:11"
 weight: 1
 ---
 

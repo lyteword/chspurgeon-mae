@@ -1,8 +1,7 @@
 ---
-title: "September 15 | Read Morning and Evening Online"
-linkTitle: "September 15"
-description: >
-  Readings for September 15 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Psalm 112:7, Psalm 148:14
+title: "September 15"
+linkTitle: "15"
+description: "Readings for September 15 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Psalm 112:7, Psalm 148:14"
 weight: 15
 ---
 

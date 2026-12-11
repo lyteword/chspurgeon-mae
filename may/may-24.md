@@ -1,8 +1,7 @@
 ---
-title: "May 24 | Read Morning and Evening Online"
-linkTitle: "May 24"
-description: >
-  Readings for May 24 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Psalm 66:20, Philippians 1:27
+title: "May 24"
+linkTitle: "24"
+description: "Readings for May 24 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Psalm 66:20, Philippians 1:27"
 weight: 24
 ---
 

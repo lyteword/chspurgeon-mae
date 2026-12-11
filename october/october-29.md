@@ -1,8 +1,7 @@
 ---
-title: "October 29 | Read Morning and Evening Online"
-linkTitle: "October 29"
-description: >
-  Readings for October 29 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Matthew 6:9, Luke 24:16
+title: "October 29"
+linkTitle: "29"
+description: "Readings for October 29 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Matthew 6:9, Luke 24:16"
 weight: 29
 ---
 

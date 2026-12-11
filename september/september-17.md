@@ -1,8 +1,7 @@
 ---
-title: "September 17 | Read Morning and Evening Online"
-linkTitle: "September 17"
-description: >
-  Readings for September 17 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Mark 9:19, Deuteronomy 1:38
+title: "September 17"
+linkTitle: "17"
+description: "Readings for September 17 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Mark 9:19, Deuteronomy 1:38"
 weight: 17
 ---
 

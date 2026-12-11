@@ -1,8 +1,7 @@
 ---
-title: "December 8 | Read Morning and Evening Online"
-linkTitle: "December 8"
-description: >
-  Readings for December 8 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Revelation 3:4, Psalm 68:10
+title: "December 8"
+linkTitle: "8"
+description: "Readings for December 8 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Revelation 3:4, Psalm 68:10"
 weight: 8
 ---
 

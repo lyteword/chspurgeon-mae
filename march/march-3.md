@@ -1,8 +1,7 @@
 ---
-title: "March 3 | Read Morning and Evening Online"
-linkTitle: "March 3"
-description: >
-  Readings for March 3 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Isaiah 48:10, Matthew 3:16
+title: "March 3"
+linkTitle: "3"
+description: "Readings for March 3 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Isaiah 48:10, Matthew 3:16"
 weight: 3
 ---
 
