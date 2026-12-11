@@ -1,8 +1,7 @@
 ---
-title: "November 16 | Read Morning and Evening Online"
-linkTitle: "November 16"
-description: >
-  Readings for November 16 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Lamentations 3:24, Isaiah 33:17
+title: "November 16"
+linkTitle: "16"
+description: "Readings for November 16 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Lamentations 3:24, Isaiah 33:17"
 weight: 16
 ---
 

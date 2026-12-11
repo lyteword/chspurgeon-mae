@@ -1,8 +1,7 @@
 ---
-title: "November 5 | Read Morning and Evening Online"
-linkTitle: "November 5"
-description: >
-  Readings for November 5 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Isaiah 54:17, Psalm 100:4
+title: "November 5"
+linkTitle: "5"
+description: "Readings for November 5 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Isaiah 54:17, Psalm 100:4"
 weight: 5
 ---
 
