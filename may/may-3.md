@@ -1,8 +1,7 @@
 ---
-title: "May 3 | Read Morning and Evening Online"
-linkTitle: "May 3"
-description: >
-  Readings for May 3 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: John 16:33, Psalm 46:1
+title: "May 3"
+linkTitle: "3"
+description: "Readings for May 3 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: John 16:33, Psalm 46:1"
 weight: 3
 ---
 
