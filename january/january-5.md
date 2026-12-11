@@ -1,8 +1,7 @@
 ---
-title: "January 5 | Read Morning and Evening Online"
-linkTitle: "January 5"
-description: >
-  Readings for January 5 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Genesis 1:4, Genesis 1:4
+title: "January 5"
+linkTitle: "5"
+description: "Readings for January 5 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Genesis 1:4, Genesis 1:4"
 weight: 5
 ---
 
