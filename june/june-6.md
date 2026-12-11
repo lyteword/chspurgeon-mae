@@ -1,8 +1,7 @@
 ---
-title: "June 6 | Read Morning and Evening Online"
-linkTitle: "June 6"
-description: >
-  Readings for June 6 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Job 40:4, 2 Corinthians 11:22
+title: "June 6"
+linkTitle: "6"
+description: "Readings for June 6 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Job 40:4, 2 Corinthians 11:22"
 weight: 6
 ---
 

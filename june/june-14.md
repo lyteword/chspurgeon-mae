@@ -1,8 +1,7 @@
 ---
-title: "June 14 | Read Morning and Evening Online"
-linkTitle: "June 14"
-description: >
-  Readings for June 14 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Psalm 37:4, Daniel 9:8
+title: "June 14"
+linkTitle: "14"
+description: "Readings for June 14 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Psalm 37:4, Daniel 9:8"
 weight: 14
 ---
 

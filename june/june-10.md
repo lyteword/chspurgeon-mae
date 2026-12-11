@@ -1,8 +1,7 @@
 ---
-title: "June 10 | Read Morning and Evening Online"
-linkTitle: "June 10"
-description: >
-  Readings for June 10 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Romans 14:8, John 5:39
+title: "June 10"
+linkTitle: "10"
+description: "Readings for June 10 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Romans 14:8, John 5:39"
 weight: 10
 ---
 

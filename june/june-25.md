@@ -1,8 +1,7 @@
 ---
-title: "June 25 | Read Morning and Evening Online"
-linkTitle: "June 25"
-description: >
-  Readings for June 25 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Isaiah 40:9, Genesis 8:9
+title: "June 25"
+linkTitle: "25"
+description: "Readings for June 25 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Isaiah 40:9, Genesis 8:9"
 weight: 25
 ---
 

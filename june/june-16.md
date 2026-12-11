@@ -1,8 +1,7 @@
 ---
-title: "June 16 | Read Morning and Evening Online"
-linkTitle: "June 16"
-description: >
-  Readings for June 16 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: John 10:28, Psalm 27:1
+title: "June 16"
+linkTitle: "16"
+description: "Readings for June 16 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: John 10:28, Psalm 27:1"
 weight: 16
 ---
 

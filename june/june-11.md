@@ -1,8 +1,7 @@
 ---
-title: "June 11 | Read Morning and Evening Online"
-linkTitle: "June 11"
-description: >
-  Readings for June 11 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: 1 John 4:19, Psalm 76:3
+title: "June 11"
+linkTitle: "11"
+description: "Readings for June 11 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: 1 John 4:19, Psalm 76:3"
 weight: 11
 ---
 

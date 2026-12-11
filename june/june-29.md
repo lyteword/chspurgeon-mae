@@ -1,8 +1,7 @@
 ---
-title: "June 29 | Read Morning and Evening Online"
-linkTitle: "June 29"
-description: >
-  Readings for June 29 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: 1 Thessalonians 4:14, 2 Chronicles 32:31
+title: "June 29"
+linkTitle: "29"
+description: "Readings for June 29 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: 1 Thessalonians 4:14, 2 Chronicles 32:31"
 weight: 29
 ---
 
