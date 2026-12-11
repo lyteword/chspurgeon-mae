@@ -1,8 +1,7 @@
 ---
-title: "December 22 | Read Morning and Evening Online"
-linkTitle: "December 22"
-description: >
-  Readings for December 22 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Isaiah 41:10, Deuteronomy 32:5
+title: "December 22"
+linkTitle: "22"
+description: "Readings for December 22 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Isaiah 41:10, Deuteronomy 32:5"
 weight: 22
 ---
 

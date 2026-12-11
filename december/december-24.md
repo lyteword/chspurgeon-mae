@@ -1,8 +1,7 @@
 ---
-title: "December 24 | Read Morning and Evening Online"
-linkTitle: "December 24"
-description: >
-  Readings for December 24 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: 2 Corinthians 8:9, Isaiah 40:5
+title: "December 24"
+linkTitle: "24"
+description: "Readings for December 24 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: 2 Corinthians 8:9, Isaiah 40:5"
 weight: 24
 ---
 

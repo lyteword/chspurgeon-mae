@@ -1,8 +1,7 @@
 ---
-title: "December 29 | Read Morning and Evening Online"
-linkTitle: "December 29"
-description: >
-  Readings for December 29 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: 1 Samuel 7:12, Matthew 22:42
+title: "December 29"
+linkTitle: "29"
+description: "Readings for December 29 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: 1 Samuel 7:12, Matthew 22:42"
 weight: 29
 ---
 

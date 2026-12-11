@@ -1,8 +1,7 @@
 ---
-title: "December 9 | Read Morning and Evening Online"
-linkTitle: "December 9"
-description: >
-  Readings for December 9 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Isaiah 30:18, Isaiah 32:18
+title: "December 9"
+linkTitle: "9"
+description: "Readings for December 9 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Isaiah 30:18, Isaiah 32:18"
 weight: 9
 ---
 

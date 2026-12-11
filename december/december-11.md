@@ -1,8 +1,7 @@
 ---
-title: "December 11 | Read Morning and Evening Online"
-linkTitle: "December 11"
-description: >
-  Readings for December 11 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: 1 Thessalonians 5:24, Colossians 3:24
+title: "December 11"
+linkTitle: "11"
+description: "Readings for December 11 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: 1 Thessalonians 5:24, Colossians 3:24"
 weight: 11
 ---
 
