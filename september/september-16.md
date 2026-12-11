@@ -1,8 +1,7 @@
 ---
-title: "September 16 | Read Morning and Evening Online"
-linkTitle: "September 16"
-description: >
-  Readings for September 16 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: 2 Peter 1:4, Job 7:12
+title: "September 16"
+linkTitle: "16"
+description: "Readings for September 16 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: 2 Peter 1:4, Job 7:12"
 weight: 16
 ---
 

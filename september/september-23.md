@@ -1,8 +1,7 @@
 ---
-title: "September 23 | Read Morning and Evening Online"
-linkTitle: "September 23"
-description: >
-  Readings for September 23 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Ephesians 1:6, Mark 9:23
+title: "September 23"
+linkTitle: "23"
+description: "Readings for September 23 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Ephesians 1:6, Mark 9:23"
 weight: 23
 ---
 

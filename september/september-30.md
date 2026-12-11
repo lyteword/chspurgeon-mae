@@ -1,8 +1,7 @@
 ---
-title: "September 30 | Read Morning and Evening Online"
-linkTitle: "September 30"
-description: >
-  Readings for September 30 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Psalm 66:2, Ecclesiastes 9:4
+title: "September 30"
+linkTitle: "30"
+description: "Readings for September 30 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Psalm 66:2, Ecclesiastes 9:4"
 weight: 30
 ---
 

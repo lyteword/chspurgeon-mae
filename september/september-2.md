@@ -1,8 +1,7 @@
 ---
-title: "September 2 | Read Morning and Evening Online"
-linkTitle: "September 2"
-description: >
-  Readings for September 2 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Mark 1:30, John 4:48
+title: "September 2"
+linkTitle: "2"
+description: "Readings for September 2 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Mark 1:30, John 4:48"
 weight: 2
 ---
 
