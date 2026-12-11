@@ -1,8 +1,7 @@
 ---
-title: "October 12 | Read Morning and Evening Online"
-linkTitle: "October 12"
-description: >
-  Readings for October 12 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Psalm 119:15, John 14:26
+title: "October 12"
+linkTitle: "12"
+description: "Readings for October 12 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Psalm 119:15, John 14:26"
 weight: 12
 ---
 

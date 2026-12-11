@@ -1,8 +1,7 @@
 ---
-title: "October 27 | Read Morning and Evening Online"
-linkTitle: "October 27"
-description: >
-  Readings for October 27 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: 2 Timothy 2:11, Isaiah 64:6
+title: "October 27"
+linkTitle: "27"
+description: "Readings for October 27 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: 2 Timothy 2:11, Isaiah 64:6"
 weight: 27
 ---
 
