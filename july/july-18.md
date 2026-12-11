@@ -1,8 +1,7 @@
 ---
-title: "July 18 | Read Morning and Evening Online"
-linkTitle: "July 18"
-description: >
-  Readings for July 18 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Numbers 2:31, Joel 2:8
+title: "July 18"
+linkTitle: "18"
+description: "Readings for July 18 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Numbers 2:31, Joel 2:8"
 weight: 18
 ---
 

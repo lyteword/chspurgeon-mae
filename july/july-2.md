@@ -1,8 +1,7 @@
 ---
-title: "July 2 | Read Morning and Evening Online"
-linkTitle: "July 2"
-description: >
-  Readings for July 2 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Psalm 33:21, Psalm 28:1
+title: "July 2"
+linkTitle: "2"
+description: "Readings for July 2 from Charles Spurgeon’s Morning and Evening. Bible passages for this day: Psalm 33:21, Psalm 28:1"
 weight: 2
 ---
 
