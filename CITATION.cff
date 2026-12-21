@@ -1,0 +1,52 @@
+cff-version: 1.2.0
+message: "If you use this digital edition, please cite both the repository and the underlying historical works using these metadata."
+type: dataset
+title: "Morning and Evening (Digital Edition)"
+authors:
+  - name: "LyteWord"
+date-released: "2026-12-21"
+repository-code: "https://github.com/lyteword/chspurgeon-mae"
+url: "https://github.com/lyteword/chspurgeon-mae"
+license: CC0-1.0
+keywords:
+  - devotional
+  - daily-readings
+  - charles-spurgeon
+  - morning-and-evening
+  - morning-by-morning
+  - evening-by-evening
+  - markdown
+  - public-domain
+references:
+  - type: book
+    title: "Morning by Morning; or, Daily Readings for the Family or the Closet"
+    authors:
+      - family-names: "Spurgeon"
+        given-names: "Charles Haddon"
+    year: 1865
+    publisher:
+      name: "Passmore & Alabaster"
+      city: "London"
+    notes: "Preface dated December 1865 (initial title-page printings 1865-1866). Companion volume to Evening by Evening (1868), later issued together in combined Morning and Evening editions. CCEL LCCN BV4811 .S6669."
+  - type: book
+    title: "Evening by Evening; or, Readings at Eventide for the Family or the Closet"
+    authors:
+      - family-names: "Spurgeon"
+        given-names: "Charles Haddon"
+    year: 1868
+    publisher:
+      name: "Passmore & Alabaster"
+      city: "London"
+    notes: "Preface dated May 1868. Companion volume to Morning by Morning (1865), later issued together in combined Morning and Evening editions. CCEL LCCN BV4811 .S6669."
+  - type: data
+    title: "Morning and Evening: Daily Readings"
+    authors:
+      - family-names: "Spurgeon"
+        given-names: "Charles Haddon"
+    year: 2001
+    isbn: "1-57799-914-2"
+    publisher:
+      name: "Christian Classics Ethereal Library"
+      city: "Grand Rapids"
+    url: "https://ccel.org/ccel/spurgeon/morneve/morneve"
+    notes: "CCEL ThML v1.0, converted 2001-06-24 from Logos Research Systems electronic source."
