@@ -11,7 +11,7 @@ weight: 19
 
 > “He shall stand and feed in the strength of the Lord.” &mdash; Micah 5:4
 
-Christ’s reign in his Church is that of a shepherd&mdash;king. He has supremacy, but it is the superiority of a wise and tender shepherd over his needy and loving flock; he commands and receives obedience, but it is the willing obedience of the well&mdash;cared&mdash;for sheep, rendered joyfully to their beloved Shepherd, whose voice they know so well. He rules by the force of love and the energy of goodness.
+Christ’s reign in his Church is that of a shepherd-king. He has supremacy, but it is the superiority of a wise and tender shepherd over his needy and loving flock; he commands and receives obedience, but it is the willing obedience of the well-cared-for sheep, rendered joyfully to their beloved Shepherd, whose voice they know so well. He rules by the force of love and the energy of goodness.
 
 His reign is practical in its character. It is said, “He shall stand and feed .” The great Head of the Church is actively engaged in providing for his people. He does not sit down upon the throne in empty state, or hold a sceptre without wielding it in government. No, he stands and feeds. The expression “feed,” in the original, is like an analogous one in the Greek, which means to shepherdize, to do everything expected of a shepherd: to guide, to watch, to preserve, to restore, to tend, as well as to feed.
 
