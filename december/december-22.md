@@ -15,6 +15,9 @@ God has a strong reserve with which to discharge this engagement; for he is able
 
 O thou who art my God and my strength, I can believe that this promise shall be fulfilled, for the boundless reservoir of thy grace can never be exhausted, and the overflowing storehouse of thy strength can never be emptied by thy friends or rifled by thine enemies.
 
+> “Now let the feeble all be strong,  
+> And make Jehovah’s arm their song.”
+
 
 ## Evening
 
