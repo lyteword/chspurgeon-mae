@@ -15,6 +15,9 @@ Why was Christ chosen out of the people? Speak, my heart, for heart&mdash;though
 
 Christ was also chosen out of the people that he might know our wants and sympathize with us. “He was tempted in all points like as we are, yet without sin.” In all our sorrows we have his sympathy. Temptation, pain, disappointment, weakness, weariness, poverty&mdash;he knows them all, for he has felt all. Remember this, Christian, and let it comfort thee. However difficult and painful thy road, it is marked by the footsteps of thy Saviour; and even when thou reachest the dark valley of the shadow of death, and the deep waters of the swelling Jordan, thou wilt find his footprints there. In all places whithersoever we go, he has been our forerunner; each burden we have to carry, has once been laid on the shoulders of Immanuel.
 
+> “His way was much rougher and darker than mine  
+> Did Christ, my Lord, suffer, and shall I repine?”
+
 Take courage! Royal feet have left a blood&mdash;red track upon the road, and consecrated the thorny path forever.
 
 
