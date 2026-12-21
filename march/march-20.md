@@ -15,6 +15,13 @@ This was a golden name which the ancient Church in her most joyous moments was w
 
 O that we knew more of thee, thou ever precious one!
 
+> “My sole possession is thy love;  
+> In earth beneath, or heaven above,  
+> I have no other store;  
+> And though with fervent suit I pray,  
+> And importune thee day by day,  
+> I ask thee nothing more.”
+
 
 ## Evening
 
