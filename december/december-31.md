@@ -23,6 +23,11 @@ Personality is declared most fully. The sinner must come to Jesus, not to works,
 
 No waiting or preparation is so much as hinted at. Drinking represents a reception for which no fitness is required. A fool, a thief, a harlot can drink; and so sinfulness of character is no bar to the invitation to believe in Jesus. We want no golden cup, no bejewelled chalice, in which to convey the water to the thirsty; the mouth of poverty is welcome to stoop down and quaff the flowing flood. Blistered, leprous, filthy lips may touch the stream of divine love; they cannot pollute it, but shall themselves be purified. Jesus is the fount of hope. Dear reader, hear the dear Redeemer’s loving voice as he cries to each of us,
 
+> “IF ANY MAN THIRST,  
+> LET HIM  
+> COME UNTO ME  
+> AND DRINK.”
+
 
 ## Evening
 
@@ -32,3 +37,8 @@ Not saved! Dear reader, is this your mournful plight? Warned of the judgment to 
 
 Reader, suppose you should die unsaved, your doom no words can picture. Write out your dread estate in tears and blood, talk of it with groans and gnashing of teeth: you will be punished with everlasting destruction from the glory of the Lord, and from the glory of his power. A brother’s voice would fain startle you into earnestness. O be wise, be wise in time, and ere another year begins, believe in Jesus, who is able to save to the uttermost. Consecrate these last hours to lonely thought, and if deep repentance be bred in you, it will be well; and if it lead to a humble faith in Jesus, it will be best of all. O see to it that this year pass not away, and you an unforgiven spirit. Let not the new year’s midnight peals sound upon a joyless spirit! Now, now, NOW believe, and live.
 
+> “ESCAPE FOR THY LIFE;  
+> LOOK NOT BEHIND THEE,  
+> NEITHER STAY THOU IN ALL THE PLAIN;  
+> ESCAPE TO THE MOUNTAIN,  
+> LEST THOU BE CONSUMED.”
