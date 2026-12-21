@@ -15,7 +15,6 @@ This covenant is divine in its origin. “ He hath made with me an everlasting c
 
 This covenant is everlasting in its duration. An everlasting covenant means a covenant which had no beginning, and which shall never, never end. How sweet amidst all the uncertainties of life, to know that “the foundation of the Lord standeth sure,” and to have God’s own promise, “My covenant will I not break, nor alter the thing that is gone out of my lips.” Like dying David, I will sing of this, even though my house be not so with God as my heart desireth.
 
-
 ## Evening
 
 > “I clothed thee also with broidered work, and shod thee with badgers’ skin, and I girded thee about with fine linen, and I covered thee with silk.” &mdash; Ezekiel 16:10
@@ -24,3 +23,7 @@ See with what matchless generosity the Lord provides for his people’s apparel.
 
 What, then? Is there no inference from this? Surely there is gratitude to be felt and joy to be expressed. Come, my heart, refuse not thy evening hallelujah! Tune thy pipes! Touch thy chords!
 
+> “Strangely, my soul, art thou arrayed  
+> By the Great Sacred Three!  
+> In sweetest harmony of praise  
+> Let all thy powers agree.”
