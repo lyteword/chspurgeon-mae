@@ -15,6 +15,11 @@ Amid the rabble rout which hounded the Redeemer to his doom, there were some gra
 
 Why those women loved and wept it were not hard to guess: but they could not have had greater reasons for love and grief than my heart has. Nain’s widow saw her son restored&mdash;but I myself have been raised to newness of life. Peter’s wife’s mother was cured of the fever&mdash;but I of the greater plague of sin. Out of Magdalene seven devils were cast&mdash;but a whole legion out of me. Mary and Martha were favoured with visits&mdash;but he dwells with me. His mother bare his body&mdash;but he is formed in me the hope of glory. In nothing behind the holy women in debt, let me not be behind them in gratitude or sorrow.
 
+> “Love and grief my heart dividing,  
+> With my tears his feet I'll lave&mdash;  
+> Constant still in heart abiding,  
+> Weep for him who died to save.”
+
 
 ## Evening
 
