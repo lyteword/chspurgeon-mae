@@ -15,6 +15,9 @@ This morning let us hear the Lord Jesus speak to each one of us: “I will help 
 
 O my soul, is not this enough? Dost thou need more strength than the omnipotence of the United Trinity? Dost thou want more wisdom than exists in the Father, more love than displays itself in the Son, or more power than is manifest in the influences of the Spirit? Bring hither thine empty pitcher! Surely this well will fill it. Haste, gather up thy wants, and bring them here&mdash;thine emptiness, thy woes, thy needs. Behold, this river of God is full for thy supply; what canst thou desire beside? Go forth, my soul, in this thy might. The Eternal God is thine helper!
 
+> “Fear not, I am with thee, oh, be not dismay'd!  
+> I, I am thy God, and will still give thee aid.”
+
 
 ## Evening
 
