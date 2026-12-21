@@ -15,6 +15,11 @@ One great besetting sin of ancient Israel was idolatry, and the spiritual Israel
 
 It is truly said that “they are no gods,” for the objects of our foolish love are very doubtful blessings, the solace which they yield us now is dangerous, and the help which they can give us in the hour of trouble is little indeed. Why, then, are we so bewitched with vanities? We pity the poor heathen who adore a god of stone, and yet worship a god of gold. Where is the vast superiority between a god of flesh and one of wood? The principle, the sin, the folly is the same in either case, only that in ours the crime is more aggravated because we have more light, and sin in the face of it. The heathen bows to a false deity, but the true God he has never known; we commit two evils, inasmuch as we forsake the living God and turn unto idols. May the Lord purge us all from this grievous iniquity!
 
+> “The dearest idol I have known,  
+> Whate'er that idol be;  
+> Help me to tear it from thy throne,  
+> And worship only thee.”
+
 
 ## Evening
 
