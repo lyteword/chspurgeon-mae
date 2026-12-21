@@ -20,7 +20,7 @@ Be patient! The Husbandman waits until he reaps his harvest. Be patient; for you
 > “A few more rolling suns, at most,  
 > Will land thee on fair Canaan’s coast.”
 
-Thy head may be crowned with thorny troubles now, but it shall wear a starry crown ere long; thy hand may be filled with cares&mdash;it shall sweep the strings of the harp of heaven soon. Thy garments may be soiled with dust now; they shall be white by&mdash;and&mdash;by. Wait a little longer. Ah! how despicable our troubles and trials will seem when we look back upon them! Looking at them here in the prospect, they seem immense; but when we get to heaven we shall then
+Thy head may be crowned with thorny troubles now, but it shall wear a starry crown ere long; thy hand may be filled with cares&mdash;it shall sweep the strings of the harp of heaven soon. Thy garments may be soiled with dust now; they shall be white by-and-by. Wait a little longer. Ah! how despicable our troubles and trials will seem when we look back upon them! Looking at them here in the prospect, they seem immense; but when we get to heaven we shall then
 
 > “With transporting joys recount,  
 > The labours of our feet.”
