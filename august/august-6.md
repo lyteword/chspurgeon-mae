@@ -19,6 +19,13 @@ What enemies are abroad? Errors are a numerous horde, and new ones appear every 
 
 But watchman, when comes the morning? The Bridegroom tarries. Are there no signs of his coming forth as the Sun of Righteousness? Has not the morning star arisen as the pledge of day? When will the day dawn, and the shadows flee away? O Jesus, if thou come not in person to thy waiting Church this day, yet come in Spirit to my sighing heart, and make it sing for joy.
 
+> “Now all the earth is bright and glad  
+> With the fresh morn;  
+> But all my heart is cold, and dark and sad:  
+> Sun of the soul, let me behold thy dawn!  
+> Come, Jesus, Lord,  
+> O quickly come, according to thy word.”
+
 
 ## Evening
 
