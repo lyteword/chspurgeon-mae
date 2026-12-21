@@ -15,7 +15,6 @@ Such persons thought themselves safe because they were with both parties: they w
 
 My soul, search thyself this morning, and see whether thou art guilty of double&mdash;dealing. Thou professest to be a follower of Jesus&mdash;dost thou truly love him? Is thy heart right with God? Art thou of the family of old Father Honest, or art thou a relative of Mr. By&mdash;ends? A name to live is of little value if I be indeed dead in trespasses and sins. To have one foot on the land of truth, and another on the sea of falsehood, will involve a terrible fall and a total ruin. Christ will be all or nothing. God fills the whole universe, and hence there is no room for another god; if, then, he reigns in my heart, there will be no space for another reigning power. Do I rest alone on Jesus crucified, and live alone for him? Is it my desire to do so? Is my heart set upon so doing? If so, blessed be the mighty grace which has led me to salvation; and if not so, O Lord, pardon my sad offence, and unite my heart to fear thy name.
 
-
 ## Evening
 
 > “And Laban said, It must not be so done in our country, to give the younger before the firstborn.” &mdash; Genesis 29:26
@@ -24,3 +23,7 @@ We do not excuse Laban for his dishonesty, but we scruple not to learn from the 
 
 My soul, what sayest thou, art thou so vain as to hope to break through the heavenly rule? Dost thou hope for reward without labour, or honour without toil? Dismiss the idle expectation, and be content to take the ill&mdash;favoured things for the sake of the sweet love of Jesus, which will recompense thee for all. In such a spirit, labouring and suffering, thou wilt find bitters grow sweet, and hard things easy. Like Jacob, thy years of service will seem unto thee but a few days for the love thou hast to Jesus; and when the dear hour of the wedding feast shall come, all thy toils shall be as though they had never been&mdash;an hour with Jesus will make up for ages of pain and labour.
 
+> Jesus, to win thyself so fair,  
+> Thy cross I will with gladness bear:  
+> Since so the rules of heaven ordain,  
+> The first I'll wed the next to gain.
