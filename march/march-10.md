@@ -15,6 +15,9 @@ weight: 10
 
 We bless God, then, for our afflictions; we thank him for our changes; we extol his name for losses of property; for we feel that had he not chastened us thus, we might have become too secure. Continued worldly prosperity is a fiery trial.
 
+> “Afflictions, though they seem severe,  
+> In mercy oft are sent.”
+
 
 ## Evening
 
