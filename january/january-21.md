@@ -23,7 +23,7 @@ As many as God hath chosen, as many as Christ hath redeemed, as many as the Spir
 > “Part of the host have crossed the flood,  
 > And part are crossing now.”
 
-The vanguard of the army has already reached the shore. We are marching through the depths; we are at this day following hard after our Leader into the heart of the sea. Let us be of good cheer: the rear&mdash;guard shall soon be where the vanguard already is; the last of the chosen ones shall soon have crossed the sea, and then shall be heard the song of triumph, when all are secure. But oh! if one were absent&mdash;oh! if one of his chosen family should be cast away&mdash;it would make an everlasting discord in the song of the redeemed, and cut the strings of the harps of paradise, so that music could never be extorted from them.
+The vanguard of the army has already reached the shore. We are marching through the depths; we are at this day following hard after our Leader into the heart of the sea. Let us be of good cheer: the rear-guard shall soon be where the vanguard already is; the last of the chosen ones shall soon have crossed the sea, and then shall be heard the song of triumph, when all are secure. But oh! if one were absent&mdash;oh! if one of his chosen family should be cast away&mdash;it would make an everlasting discord in the song of the redeemed, and cut the strings of the harps of paradise, so that music could never be extorted from them.
 
 
 ## Evening
