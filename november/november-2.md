@@ -15,6 +15,11 @@ It is well for us that, amidst all the variableness of life, there is One whom c
 
 The stability which the anchor gives the ship when it has at last obtained a hold&mdash;fast, is like that which the Christian’s hope affords him when it fixes itself upon this glorious truth. With God “is no variableness, neither shadow of turning.” Whatever his attributes were of old, they are now; his power, his wisdom, his justice, his truth, are alike unchanged. He has ever been the refuge of his people, their stronghold in the day of trouble, and he is their sure Helper still. He is unchanged in his love. He has loved his people with “an everlasting love”; he loves them now as much as ever he did, and when all earthly things shall have melted in the last conflagration, his love will still wear the dew of its youth. Precious is the assurance that he changes not! The wheel of providence revolves, but its axle is eternal love.
 
+> “Death and change are busy ever,  
+> Man decays, and ages move;  
+> But his mercy waneth never;  
+> God is wisdom, God is love.”
+
 
 ## Evening
 
