@@ -19,7 +19,6 @@ His reign is continual in its duration. It is said, “ He shall stand and feed;
 
 His reign is effectually powerful in its action; “He shall feed in the strength of Jehovah.” Wherever Christ is, there is God; and whatever Christ does is the act of the Most High. Oh! it is a joyful truth to consider that he who stands today representing the interests of his people is very God of very God, to whom every knee shall bow. Happy are we who belong to such a shepherd, whose humanity communes with us, and whose divinity protects us. Let us worship and bow down before him as the people of his pasture.
 
-
 ## Evening
 
 > “Pull me out of the net that they have laid privily for me: for thou art my strength.” &mdash; Psalm 31:4
@@ -28,3 +27,7 @@ Our spiritual foes are of the serpent’s brood, and seek to ensnare us by subtl
 
 “ For thou art my strength .” What an inexpressible sweetness is to be found in these few words! How joyfully may we encounter toils, and how cheerfully may we endure sufferings, when we can lay hold upon celestial strength. Divine power will rend asunder all the toils of our enemies, confound their politics, and frustrate their knavish tricks; he is a happy man who has such matchless might engaged upon his side. Our own strength would be of little service when embarrassed in the nets of base cunning, but the Lord’s strength is ever available; we have but to invoke it, and we shall find it near at hand. If by faith we are depending alone upon the strength of the mighty God of Israel, we may use our holy reliance as a plea in supplication.
 
+> “Lord, evermore thy face we seek:  
+> Tempted we are, and poor, and weak;  
+> Keep us with lowly hearts, and meek.  
+> Let us not fall. Let us not fall.”
