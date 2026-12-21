@@ -15,6 +15,11 @@ Christ himself is the builder of his spiritual temple, and he has built it on th
 
 As in the building of Solomon’s temple, “there was neither hammer, nor axe, nor any tool of iron, heard in the house,” because all was brought perfectly ready for the exact spot it was to occupy&mdash;so is it with the temple which Jesus builds; the making ready is all done on earth. When we reach heaven, there will be no sanctifying us there, no squaring us with affliction, no planing us with suffering. No, we must be made meet here&mdash;all that Christ will do beforehand; and when he has done it, we shall be ferried by a loving hand across the stream of death, and brought to the heavenly Jerusalem, to abide as eternal pillars in the temple of our Lord.
 
+> “Beneath his eye and care,  
+> The edifice shall rise,  
+> Majestic, strong, and fair,  
+> And shine above the skies.”
+
 
 ## Evening
 
