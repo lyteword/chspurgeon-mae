@@ -15,6 +15,11 @@ The teaching of these words must seem very surprising to those who are strangers
 
 Delight and true religion are as allied as root and flower; as indivisible as truth and certainty; they are, in fact, two precious jewels glittering side by side in a setting of gold.
 
+> “'Tis when we taste thy love,  
+> Our joys divinely grow,  
+> Unspeakable like those above,  
+> And heaven begins below.”
+
 
 ## Evening
 
